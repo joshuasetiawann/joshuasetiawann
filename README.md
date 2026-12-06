@@ -1,4 +1,17 @@
-# Hi, I'm Joshua Setiawan
+<div align="center">
+
+# 👋 Hi, I'm Joshua Setiawan
+
+**Building web and mobile apps, exploring AI, and learning by creating.**
+
+![Python 3](https://img.shields.io/badge/Python-3-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-C99500?style=flat&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
+
+</div>
+
+---
 
 I build web and mobile apps, experiment with AI tools, and explore how software works from the interface down to the kernel.
 
