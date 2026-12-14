@@ -66,7 +66,7 @@ A **personal workspace** for tasks, notes, finances, and routines. Review propos
 </td>
 <td width="50%" valign="top">
 
-### ✅ [Tasktify](https://github.com/joshuasetiawann/Tasktivity-Productivity-App-Integrated-Using-AI)
+### ✅ [Tasktivity](https://github.com/joshuasetiawann/Tasktivity-Productivity-App-Integrated-Using-AI)
 
 An **AI daily planner** that turns a task list into a schedule. Earn XP, level up, and build a streak as you finish tasks.
 
