@@ -47,45 +47,50 @@ class Joshua:
 
 ## 🚀 Featured Projects
 
-### 🖥️ [THUOS — THUNITY-OS](https://github.com/joshuasetiawann/THUNITY-OS)
-A **from-scratch x86 operating system** — a real, bootable kernel in **C + Assembly** with paging, cooperative multitasking, a RAM filesystem, ring-3 user mode, a **1024×768 truecolor desktop** with apps, and **USB-HID** keyboard + mouse. Boot-verified in QEMU by CI on every push.
+### ⚡ [RelayCLI](https://github.com/joshuasetiawann/relaycli)
 
-`C` · `x86 Assembly` · `OS Dev` · `QEMU` · `CI`
+An **AI coding agent for the terminal and desktop**. Switch between cloud models and local Ollama, connect tools through MCP, and choose when the agent needs approval to edit files or run commands.
+
+`Python` · `LiteLLM` · `Ollama` · `MCP`
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 [AllHaven Command Center](https://github.com/joshuasetiawann/AllHaven-Application)
-A **local-first AI command center** for personal & company productivity — unifies tasks, notes, finance, and a **multi-agent AI** assistant (up to 10 agents across 15 providers) with human-in-the-loop approval for every risky action.
+### 🏡 [AllHaven](https://github.com/joshuasetiawann/AllHaven-Application)
 
-`Python` · `FastAPI` · `Next.js` · `PostgreSQL`
+A **personal workspace** for tasks, notes, finances, and routines. Review proposed AI actions before they run.
+
+`FastAPI` · `Next.js` · `PostgreSQL`
 
 </td>
 <td width="50%" valign="top">
 
-### ⚡ [Tasktivity](https://github.com/joshuasetiawann/Tasktivity-Productivity-App-Integrated-Using-AI)
-An **AI-powered productivity platform** that auto-builds your daily schedule, gamifies progress with XP & streaks, and ships real-time analytics — live on Vercel.
+### ✅ [Tasktify](https://github.com/joshuasetiawann/Tasktivity-Productivity-App-Integrated-Using-AI)
 
-`JavaScript` · `Supabase` · `OpenRouter` · `n8n`
+An **AI daily planner** that turns a task list into a schedule. Earn XP, level up, and build a streak as you finish tasks.
+
+`JavaScript` · `Supabase` · `OpenRouter`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 👁️ [Object Recognition with YOLOv8](https://github.com/joshuasetiawann/Object-Recognition-with-Yolo8)
-Real-time **object detection** powered by **YOLOv8 + OpenCV** — a hands-on computer-vision build.
+### 🧠 [ThuAI](https://github.com/joshuasetiawann/ThuAI-Personal-Business-Organization-AI)
 
-`Python` · `YOLOv8` · `OpenCV`
+A **local AI workspace** where a council of agents weighs options, challenges assumptions, and records decisions for future reference.
+
+`FastAPI` · `React` · `Ollama`
 
 </td>
 <td width="50%" valign="top">
 
-### 🗂️ [ThuAI — Personal & Business Organization AI](https://github.com/joshuasetiawann/ThuAI-Personal-Business-Organization-AI)
-An **AI assistant for personal & business organization**, bringing planning and everyday workflows under one AI-driven roof.
+### 📦 [Invento](https://github.com/joshuasetiawann/Invento-Warehouse-Tracker-Application)
 
-`Python` · `AI`
+A **warehouse tracker** for scanning barcodes, finding products by location, and checking stock movements and low-stock alerts.
+
+`Next.js` · `TypeScript` · `Supabase`
 
 </td>
 </tr>
